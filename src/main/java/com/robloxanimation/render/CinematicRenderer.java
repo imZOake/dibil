@@ -11,7 +11,7 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.BufferBuilder;
 import net.minecraft.client.render.VertexConsumerProvider;
 import net.minecraft.client.render.VertexFormat;
-import net.minecraft.client.render.VertexSorter;
+import com.mojang.blaze3d.systems.VertexSorter;
 import net.minecraft.client.sound.PositionedSoundInstance;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.sound.SoundEvent;
